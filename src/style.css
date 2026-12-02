@@ -1,0 +1,128 @@
+:root {
+  --dark: #252525;
+  --light: #ffffff;
+  --blue: #6889a7;
+  --blue-dim: #4a6480;
+  --border: 3px solid #ffffff;
+  --border-blue: 3px solid #6889a7;
+  --shadow: 6px 6px 0px #ffffff;
+  --shadow-blue: 6px 6px 0px #6889a7;
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  background: var(--dark);
+  color: var(--light);
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  text-align: center;
+}
+
+main {
+  padding: 2rem;
+  animation: fade 2.4s ease-out both;
+}
+
+.logo {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto;
+  display: grid;
+  place-items: center;
+  border: 1px dashed var(--blue);
+  border-radius: 6px;
+  color: var(--blue);
+  font-size: 0.85rem;
+  object-fit: cover;
+  animation: float 8s ease-in-out infinite alternate;
+}
+
+.brand {
+  margin-top: 2rem;
+  color: var(--blue);
+}
+
+h1 {
+  margin-top: 0.6rem;
+  font-size: clamp(1.5rem, 5vw, 2.5rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.text {
+  margin: 1rem auto 0;
+  max-width: 32rem;
+  line-height: 1.7;
+  opacity: 0.65;
+}
+
+.status {
+  margin-top: 2rem;
+  color: var(--blue);
+  font-size: 0.9rem;
+}
+
+.cursor {
+  display: inline-block;
+  width: 0.6em;
+  height: 1em;
+  margin-left: 0.4em;
+  vertical-align: text-bottom;
+  background: var(--blue);
+  animation: blink 2.4s ease-in-out infinite;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0.1;
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+  }
+}
+
+.links {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.links a {
+  color: var(--light);
+  text-decoration: none;
+  border-bottom: 1px solid var(--blue-dim);
+  transition: color 0.4s ease, border-color 0.4s ease;
+}
+
+.links a:hover,
+.links a:focus-visible {
+  color: var(--blue);
+  border-color: var(--blue);
+}

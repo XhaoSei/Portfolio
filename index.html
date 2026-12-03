@@ -3,25 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>XhaoSei</title>
+  <title>XhaoSei | Developer from Nepal</title>
+  <meta name="description" content="I'm XhaoSei, a developer from Nepal. I build websites, terminal tools, small hardware projects and games, and I'm still learning.">
   <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#252525">
   <link rel="canonical" href="https://xhaosei.com/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="XhaoSei">
   <meta property="og:url" content="https://xhaosei.com/">
-  <meta property="og:title" content="XhaoSei">
+  <meta property="og:title" content="XhaoSei | Developer from Nepal">
+  <meta property="og:description" content="A developer from Nepal who builds websites, terminal tools, small hardware projects and games.">
+  <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap">
   <link rel="stylesheet" href="src/style.css">
+  <script src="src/script.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "XhaoSei",
     "url": "https://xhaosei.com/",
-    "jobTitle": "Developer",
+    "jobTitle": "Beginner developer",
     "address": { "@type": "PostalAddress", "addressCountry": "NP" },
+    "knowsAbout": ["Web development", "CLI tools", "Hardware projects", "Game development"],
     "sameAs": [
       "https://github.com/XhaoSei",
       "https://x.com/XhaoSei",
@@ -31,19 +38,25 @@
   </script>
 </head>
 <body>
+  <div class="loader" aria-hidden="true"><span></span></div>
   <main>
-    <!-- <div class="logo">logo</div> -->
-    <p class="brand">xhaosei.com</p>
-    <h1>Website under development</h1>
-    <p class="text">A new site is being built.</p>
-    <p class="status">status: building<span class="cursor"></span></p>
-    <nav class="links">
+    <p class="brand">Developer from Nepal</p>
+    <h1>Hi, I'm XhaoSei</h1>
+    <div class="terminal">
+      <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>about.txt</span></div>
+      <p>I build websites, terminal tools and small hardware projects, and I make games when I have an idea. I'm still learning, and this is where I share what I make.</p>
+    </div>
+    <p class="status">Currently learning new things<span class="cursor"></span></p>
+    <nav class="links" aria-label="Profiles">
       <a href="https://github.com/XhaoSei" rel="me">GitHub</a>
       <a href="https://x.com/XhaoSei" rel="me">X</a>
       <a href="https://xhaosei.itch.io/" rel="me">itch.io</a>
       <a href="mailto:hello@xhaosei.com">Email</a>
     </nav>
   </main>
-  <script src="src/script.js"></script>
+  <aside class="notice">
+    <strong>Under development</strong>
+    <p>This is a temporary page while the full site is being built.</p>
+  </aside>
 </body>
 </html>

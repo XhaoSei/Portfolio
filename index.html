@@ -9,15 +9,26 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#252525">
   <link rel="canonical" href="https://xhaosei.com/">
+  <link rel="icon" href="assets/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon/android-chrome-192x192.png">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="assets/favicon/site.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="XhaoSei">
   <meta property="og:url" content="https://xhaosei.com/">
   <meta property="og:title" content="XhaoSei | Developer from Nepal">
   <meta property="og:description" content="A developer from Nepal who builds websites, terminal tools, small hardware projects and games.">
+  <meta property="og:image" content="https://xhaosei.com/assets/Logo.png">
+  <meta property="og:image:alt" content="XhaoSei logo">
   <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap">
+  <link rel="preload" href="assets/X-Logo.png" as="image">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Kolker+Brush&display=swap">
+  <script>try { if (sessionStorage.seen) document.documentElement.className = "seen"; } catch (e) {}</script>
+  <noscript><style>.loader { display: none; }</style></noscript>
   <link rel="stylesheet" href="src/style.css">
   <script src="src/script.js" defer></script>
   <script type="application/ld+json">
@@ -26,6 +37,7 @@
     "@type": "Person",
     "name": "XhaoSei",
     "url": "https://xhaosei.com/",
+    "image": "https://xhaosei.com/assets/Logo.png",
     "jobTitle": "Beginner developer",
     "address": { "@type": "PostalAddress", "addressCountry": "NP" },
     "knowsAbout": ["Web development", "CLI tools", "Hardware projects", "Game development"],
@@ -38,10 +50,13 @@
   </script>
 </head>
 <body>
-  <div class="loader" aria-hidden="true"><span></span></div>
+  <div class="loader" aria-hidden="true">
+    <img src="assets/X-Logo.png" alt="">
+    <span></span>
+  </div>
   <main>
     <p class="brand">Developer from Nepal</p>
-    <h1>Hi, I'm XhaoSei</h1>
+    <h1>Hi, I'm Xhao<span>Sei</span></h1>
     <div class="terminal">
       <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>about.txt</span></div>
       <p>I build websites, terminal tools and small hardware projects, and I make games when I have an idea. I'm still learning, and this is where I share what I make.</p>

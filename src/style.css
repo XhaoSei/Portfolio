@@ -31,11 +31,19 @@ body {
   position: fixed;
   inset: 0;
   z-index: 10;
-  display: grid;
-  place-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
   background: var(--dark);
   transition: opacity 0.6s ease, visibility 0.6s;
-  animation: hide 0s 4s forwards;
+}
+
+.loader img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
 }
 
 .loader span {
@@ -60,9 +68,14 @@ body {
   visibility: hidden;
 }
 
+.seen .loader {
+  display: none;
+}
+
+
 main {
   width: min(100%, 36rem);
-  padding: 3rem 1.5rem;
+  padding: 5rem 1.5rem 3rem;
 }
 
 .logo {
@@ -84,10 +97,15 @@ main {
 }
 
 h1 {
-  margin-top: 0.5rem;
-  font-size: clamp(1.75rem, 6vw, 2.5rem);
+  margin-top: 0.25rem;
+  font-family: "Kolker Brush", cursive;
+  font-size: clamp(2.5rem, 10vw, 4rem);
+  font-weight: 400;
   line-height: 1.2;
-  letter-spacing: -0.02em;
+}
+
+h1 span {
+  color: var(--blue);
 }
 
 .terminal {
@@ -192,13 +210,6 @@ h1 {
 @keyframes slide {
   to {
     transform: translateX(150%);
-  }
-}
-
-@keyframes hide {
-  to {
-    opacity: 0;
-    visibility: hidden;
   }
 }
 
